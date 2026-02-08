@@ -1,0 +1,93 @@
+[
+  {
+    "id": 201,
+    "family": "Nymphalidae",
+    "genus": "Danaus plexippus",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-String_of_Monarchs%2C_Pismo_Preserve.jpg"
+  },
+  {
+    "id": 202,
+    "family": "Nymphalidae",
+    "genus": "Morpho menelaus",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Morpho_menelaus_huebneri_MHNT_Male.jpg"
+  },
+  {
+    "id": 203,
+    "family": "Papilionidae",
+    "genus": "Papilio",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Spanish_festoon_(Zerynthia_rumina).jpg"
+  },
+  {
+    "id": 204,
+    "family": "Nymphalidae",
+    "genus": "Greta oto",
+    "poisonous": false,
+    "referenceImage": "https://github.com/calambalanie91/butterflies-data/blob/main/butterfly_images/960px-E3000_-_the_wings-become-windows_butterfly._(by-sa).jpg"
+  },
+  {
+    "id": 205,
+    "family": "Nymphalidae",
+    "genus": "Vanessa atalanta",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/500px-Red_admiral_butterfly_(Vanessa_atalanta)_underside_3.jpg"
+  },
+  {
+    "id": 206,
+    "family": "Nymphalidae",
+    "genus": "Aglais io",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Peacock_butterfly_(Aglais_io)_2.jpg"
+  },
+  {
+    "id": 207,
+    "family": "Nymphalidae",
+    "genus": "Heliconius charithonia",
+    "poisonous": true,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Zebra_(Heliconius_charithonia_ramsdeni)_underside.jpg"
+  },
+  {
+    "id": 208,
+    "family": "Nymphalidae",
+    "genus": "Vanessa cardui",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Butterfly_August_2008-3.jpg"
+  },
+  {
+    "id": 209,
+    "family": "Lycaenidae",
+    "genus": "Polyommatus icarus",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/500px-Common_blues_(Polyommatus_icarus)_mating%2C_male_(l)_and_female_(r).jpg"
+  },
+  {
+    "id": 210,
+    "family": "Papilionidae",
+    "genus": "Parnassius apollo",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Papilionidae_-_Parnassius_apollo.jpg"
+  },
+  {
+    "id": 211,
+    "family": "Papilionidae",
+    "genus": "Papilio palinurus",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Butterfly_2_houston.jpg"
+  },
+  {
+    "id": 212,
+    "family": "Pieridae",
+    "genus": "Hebomoia glaucippe",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Hebomoia_glaucippe_sulphurea.jpg"
+  },
+  {
+    "id": 213,
+    "family": "Nymphalidae",
+    "genus": "Apatura iris",
+    "poisonous": false,
+    "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Purple_emperor_(Apatura_iris)_male_underside.jpg"
+  }
+]

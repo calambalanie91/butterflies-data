@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "name": "Monarch",
+    "description": "The Monarch butterfly is famous for its long-distance migration across North America.",
+    "wingspan_mm": 100,
+    "endangered": false,
+    "discovered": "1758-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Monarch_In_May.jpg",
+    "habitatType": "forest",
+    "colors": ["orange", "black", "white"],
+    "taxonomy": {
+      "id": 201,
+      "family": "Nymphalidae",
+      "genus": "Danaus plexippus",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-String_of_Monarchs%2C_Pismo_Preserve.jpg"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Blue Morpho",
+    "description": "Known for its iridescent blue wings, the Blue Morpho is one of the most striking butterflies.",
+    "wingspan_mm": 150,
+    "endangered": false,
+    "discovered": "1758-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Morpho_menelaus_huebneri_MHNT_Male_Dos.jpg",
+    "habitatType": "rainforest",
+    "colors": ["blue", "black"],
+    "taxonomy": {
+      "id": 202,
+      "family": "Nymphalidae",
+      "genus": "Morpho menelaus",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Morpho_menelaus_huebneri_MHNT_Male.jpg"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Swallowtail",
+    "description": "Swallowtails are large butterflies recognized by their tail-like hindwings.",
+    "wingspan_mm": 120,
+    "endangered": false,
+    "discovered": "1758-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Papilio_machaon_Mitterbach_01.jpg",
+    "habitatType": "meadow",
+    "colors": ["yellow", "black"],
+    "taxonomy": {
+      "id": 203,
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Spanish_festoon_(Zerynthia_rumina).jpg"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Glasswing",
+    "description": "The Glasswing butterfly has transparent wings that make it difficult for predators to spot.",
+    "wingspan_mm": 55,
+    "endangered": false,
+    "discovered": "1854-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/500px-Greta_oto.jpg",
+    "habitatType": "rainforest",
+    "colors": ["transparent", "brown"],
+    "taxonomy": {
+      "id": 204,
+      "family": "Nymphalidae",
+      "genus": "Greta oto",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-E3000_-_the_wings-become-windows_butterfly._(by-sa).jpg"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Red Admiral",
+    "description": "A migratory butterfly known for its bold red bands.",
+    "wingspan_mm": 70,
+    "endangered": false,
+    "discovered": "1758-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/500px-Red_admiral_butterfly_(Vanessa_atalanta)_underside_3.jpg",
+    "habitatType": "garden",
+    "colors": ["black", "red", "white"],
+    "taxonomy": {
+      "id": 205,
+      "family": "Nymphalidae",
+      "genus": "Vanessa atalanta",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/500px-Red_admiral_butterfly_(Vanessa_atalanta)_underside_3.jpg"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Peacock Butterfly",
+    "description": "Known for dramatic eye-spot patterns used to scare predators.",
+    "wingspan_mm": 75,
+    "endangered": false,
+    "discovered": "1758-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Paon-du-jour_MHNT_CUT_2013_3_14_Cahors_Dos.jpg",
+    "habitatType": "forest",
+    "colors": ["red", "blue", "black"],
+    "taxonomy": {
+      "id": 206,
+      "family": "Nymphalidae",
+      "genus": "Aglais io",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Peacock_butterfly_(Aglais_io)_2.jpg"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Zebra Longwing",
+    "description": "Recognized by its long wings and zebra-like stripes.",
+    "wingspan_mm": 90,
+    "endangered": false,
+    "discovered": "1775-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Heliconius_charithonia_2021.jpg",
+    "habitatType": "tropical",
+    "colors": ["yellow", "black"],
+    "taxonomy": {
+      "id": 207,
+      "family": "Nymphalidae",
+      "genus": "Heliconius charithonia",
+      "poisonous": true,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Zebra_(Heliconius_charithonia_ramsdeni)_underside.jpg"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Painted Lady",
+    "description": "One of the most widespread butterflies in the world.",
+    "wingspan_mm": 65,
+    "endangered": false,
+    "discovered": "1758-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Vanessa_cardui_MHNT_CUT_2013_3_14_Pontfaverger-Moronvilliers_Ventre.jpg",
+    "habitatType": "meadow",
+    "colors": ["orange", "brown", "black"],
+    "taxonomy": {
+      "id": 208,
+      "family": "Nymphalidae",
+      "genus": "Vanessa cardui",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Butterfly_August_2008-3.jpg"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Common Blue",
+    "description": "A small but vibrant butterfly common across Europe.",
+    "wingspan_mm": 35,
+    "endangered": false,
+    "discovered": "1758-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Common_blue_(Polyommatus_icarus)_male_Turna.jpg",
+    "habitatType": "grassland",
+    "colors": ["blue", "brown"],
+    "taxonomy": {
+      "id": 209,
+      "family": "Lycaenidae",
+      "genus": "Polyommatus icarus",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/500px-Common_blues_(Polyommatus_icarus)_mating%2C_male_(l)_and_female_(r).jpg"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Apollo Butterfly",
+    "description": "A high-altitude species with white wings and red eye spots.",
+    "wingspan_mm": 85,
+    "endangered": true,
+    "discovered": "1775-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/804px-Parnassius_apollo_Pirineus.jpg",
+    "habitatType": "mountain",
+    "colors": ["white", "red", "black"],
+    "taxonomy": {
+      "id": 210,
+      "family": "Papilionidae",
+      "genus": "Parnassius apollo",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Papilionidae_-_Parnassius_apollo.jpg"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Emerald Swallowtail",
+    "description": "Known for its shimmering green coloration.",
+    "wingspan_mm": 110,
+    "endangered": false,
+    "discovered": "1855-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/800px-Papilio_palinurus.magicoflife_butterfly_house.jpg",
+    "habitatType": "tropical",
+    "colors": ["green", "black"],
+    "taxonomy": {
+      "id": 211,
+      "family": "Papilionidae",
+      "genus": "Papilio palinurus",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Butterfly_2_houston.jpg"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Great Orange Tip",
+    "description": "Recognized by its bright orange wing tips.",
+    "wingspan_mm": 90,
+    "endangered": false,
+    "discovered": "1775-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Open_wing_position_of_Hebomoia_glaucippe_Linnaeus%2C_1758_%E2%80%93_Great_Orange-tip.jpg",
+    "habitatType": "forest",
+    "colors": ["white", "orange"],
+    "taxonomy": {
+      "id": 212,
+      "family": "Pieridae",
+      "genus": "Hebomoia glaucippe",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Hebomoia_glaucippe_sulphurea.jpg"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Purple Emperor",
+    "description": "A majestic butterfly known for its iridescent purple sheen.",
+    "wingspan_mm": 85,
+    "endangered": true,
+    "discovered": "1793-01-01",
+    "imageUrl": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Purple_emperor_(Apatura_iris)_male.jpg",
+    "habitatType": "forest",
+    "colors": ["purple", "black", "white"],
+    "taxonomy": {
+      "id": 213,
+      "family": "Nymphalidae",
+      "genus": "Apatura iris",
+      "poisonous": false,
+      "referenceImage": "https://raw.githubusercontent.com/calambalanie91/butterflies-data/refs/heads/main/butterfly_images/960px-Purple_emperor_(Apatura_iris)_male_underside.jpg"
+    }
+  }
+]
